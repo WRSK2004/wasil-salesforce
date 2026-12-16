@@ -3,6 +3,7 @@
     <fullName>Duration_Minutes__c</fullName>
     <description>The number of minutes the workout lasted.</description>
     <externalId>false</externalId>
+    <inlineHelpText>Enter the number of minutes it took you to complete the workout.</inlineHelpText>
     <label>Duration (Minutes)</label>
     <precision>3</precision>
     <required>true</required>
