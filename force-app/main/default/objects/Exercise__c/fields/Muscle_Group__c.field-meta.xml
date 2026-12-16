@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Muscle_Group__c</fullName>
+    <label>Muscle Group</label>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Biceps</fullName>
+                <default>false</default>
+                <label>Biceps</label>
+            </value>
+            <value>
+                <fullName>Triceps</fullName>
+                <default>false</default>
+                <label>Triceps</label>
+            </value>
+            <value>
+                <fullName>Quads</fullName>
+                <default>false</default>
+                <label>Quads</label>
+            </value>
+            <value>
+                <fullName>Shoulders</fullName>
+                <default>false</default>
+                <label>Shoulders</label>
+            </value>
+            <value>
+                <fullName>Chest</fullName>
+                <default>false</default>
+                <label>Chest</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
