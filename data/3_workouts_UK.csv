@@ -1,0 +1,31 @@
+Member,Member Email (helper - do not map),Workout Date,Workout Type,Duration (Minutes),Calories Burned,Notes
+MEM-0004,aisha.rahman@example.com,02/11/2026,Flexibility,15,48,Stretching
+MEM-0004,aisha.rahman@example.com,13/11/2026,Strength,35,259,Upper body
+MEM-0004,aisha.rahman@example.com,16/11/2026,Strength,45,329,Upper body
+MEM-0005,ben.carter@example.com,16/10/2026,Flexibility,30,89,Stretching
+MEM-0005,ben.carter@example.com,25/11/2026,Sport,60,431,Football
+MEM-0005,ben.carter@example.com,13/12/2026,Cardio,40,409,Cycle
+MEM-0006,chloe.evans@example.com,10/10/2026,Cardio,45,438,Cycle
+MEM-0006,chloe.evans@example.com,02/12/2026,Flexibility,30,102,Yoga
+MEM-0006,chloe.evans@example.com,15/12/2026,Flexibility,15,49,Stretching
+MEM-0007,daniel.okafor@example.com,17/10/2026,Sport,60,527,Cricket nets
+MEM-0007,daniel.okafor@example.com,28/11/2026,Flexibility,30,100,Yoga
+MEM-0007,daniel.okafor@example.com,10/12/2026,Sport,60,517,Cricket nets
+MEM-0008,emma.clarke@example.com,25/10/2026,Cardio,30,268,Cycle
+MEM-0008,emma.clarke@example.com,03/11/2026,Cardio,45,389,Cycle
+MEM-0008,emma.clarke@example.com,07/12/2026,Sport,60,546,Cricket nets
+MEM-0009,farhan.ali@example.com,07/10/2026,Sport,90,651,Football
+MEM-0009,farhan.ali@example.com,11/10/2026,Strength,45,307,Full body
+MEM-0009,farhan.ali@example.com,16/12/2026,Flexibility,20,63,Stretching
+MEM-0010,grace.liu@example.com,06/10/2026,Strength,45,318,Full body
+MEM-0010,grace.liu@example.com,21/10/2026,Flexibility,30,98,Yoga
+MEM-0010,grace.liu@example.com,03/12/2026,Cardio,20,226,HIIT
+MEM-0011,harry.patel@example.com,14/10/2026,Cardio,40,417,HIIT
+MEM-0011,harry.patel@example.com,19/10/2026,Strength,45,276,Full body
+MEM-0011,harry.patel@example.com,17/12/2026,Flexibility,15,47,Yoga
+MEM-0012,isla.murray@example.com,14/10/2026,Cardio,30,299,HIIT
+MEM-0012,isla.murray@example.com,11/11/2026,Sport,90,686,Football
+MEM-0012,isla.murray@example.com,03/12/2026,Sport,75,581,Cricket nets
+MEM-0013,jamal.hussain@example.com,15/11/2026,Sport,90,811,Football
+MEM-0013,jamal.hussain@example.com,20/11/2026,Strength,60,371,Upper body
+MEM-0013,jamal.hussain@example.com,06/12/2026,Sport,60,435,Cricket nets

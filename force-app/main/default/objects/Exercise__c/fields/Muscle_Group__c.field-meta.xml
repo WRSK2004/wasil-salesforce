@@ -10,19 +10,19 @@
         <valueSetDefinition>
             <sorted>false</sorted>
             <value>
-                <fullName>Biceps</fullName>
+                <fullName>Back</fullName>
                 <default>false</default>
-                <label>Biceps</label>
+                <label>Back</label>
             </value>
             <value>
-                <fullName>Triceps</fullName>
+                <fullName>Legs</fullName>
                 <default>false</default>
-                <label>Triceps</label>
+                <label>Legs</label>
             </value>
             <value>
-                <fullName>Quads</fullName>
+                <fullName>Arms</fullName>
                 <default>false</default>
-                <label>Quads</label>
+                <label>Arms</label>
             </value>
             <value>
                 <fullName>Shoulders</fullName>
@@ -33,6 +33,16 @@
                 <fullName>Chest</fullName>
                 <default>false</default>
                 <label>Chest</label>
+            </value>
+            <value>
+                <fullName>Core</fullName>
+                <default>false</default>
+                <label>Core</label>
+            </value>
+            <value>
+                <fullName>Full_Body</fullName>
+                <default>false</default>
+                <label>Full Body</label>
             </value>
         </valueSetDefinition>
     </valueSet>
