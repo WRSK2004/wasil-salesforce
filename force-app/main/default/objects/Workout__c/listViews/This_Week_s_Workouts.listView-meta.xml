@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>This_Week_s_Workouts</fullName>
+    <columns>NAME</columns>
+    <columns>Workout_Date__c</columns>
+    <columns>Member__c</columns>
+    <columns>Workout_Type__c</columns>
+    <columns>Duration_Minutes__c</columns>
+    <columns>Calories_Burned__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Workout_Date__c</field>
+        <operation>equals</operation>
+        <value>THIS_MONTH</value>
+    </filters>
+    <label>This Month&apos;s Workouts</label>
+</ListView>
